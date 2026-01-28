@@ -1,4 +1,7 @@
 {
+  "name": "cross-chain-stake-bridge",
+  "version": "1.0.0",
+  "description": "Cross-chain staking bridge contracts for L1 and L2 pool management",
   "devDependencies": {
     "prettier": "^3.1.1",
     "prettier-plugin-solidity": "^1.2.0"
